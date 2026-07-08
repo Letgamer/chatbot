@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/username.js"></script>
+    <script src="js/jquery.js"></script>
+    <script src="js/chat.js" defer></script>
+    <title>Benutzer</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Chatbot</a></li>
+            <li><a href="user.html">Benutzer</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="guide.html">Guide</a></li>
+        </ul>
+    </nav>
+    <div class="content">
+        <h1>Nutzer</h1>
+        <div id="users"></div>
+    </div>
+    <div class="user-change-section">
+        <button type="button" onclick="addUserBtn()" id="newUserBtn">Neuer Benutzer</button>
+    </div>
+    <div id="changeUserModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h3>Neuer Benutzer</h3>
+            <form id="usernameForm">
+                <input type="text" id="newUsername" placeholder="Neuer Benutzername...">
+                <button type="button" onclick="addUser()">Bestätigen</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

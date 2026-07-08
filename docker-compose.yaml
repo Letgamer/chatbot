@@ -1,0 +1,28 @@
+services:
+  chatbot:
+    build: .
+    container_name: chatbot
+    restart: always
+    ports:
+      - "8081:8081"
+    environment:
+      - DOMAIN=chatbot.let-net.cc
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.chatbot.rule=Host(`chatbot.let-net.cc`)
+      - traefik.http.routers.chatbot.entrypoints=websecure
+      - traefik.http.routers.chatbot.tls=true
+      - traefik.http.routers.chatbot.service=chatbot
+      - traefik.http.services.chatbot.loadbalancer.server.port=8081
+      - traefik.http.services.chatbot.loadbalancer.server.scheme=http
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+    networks:
+      - cloudflaretunnel
+
+networks:
+  cloudflaretunnel:
+    external: true

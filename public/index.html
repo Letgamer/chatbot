@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/username.js"></script>
+    <script src="js/jquery.js"></script>
+    <script src="js/chat.js" defer></script>
+    <title>Chatbot</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Chatbot</a></li>
+            <li><a href="user.html">Benutzer</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="guide.html">Guide</a></li>
+        </ul>
+    </nav>
+    <section class="intro-section">
+        <div class="intro-card">
+            <h2>Hi, ich bin der IT-Bot!</h2>
+            <p>
+                Ich helfe dir bei IT-Fragen und kann dir Fachwörter erklären!
+                Starte z.B. mit: <strong>Hilfe</strong>, <strong>internetproblem</strong> oder <strong>compiler</strong>.
+            </p>
+            <ul class="quick-prompts">
+                <li>"Was ist eine API?"</li>
+                <li>"Ich habe ein Druckerproblem"</li>
+                <li>"Was ist ein Compiler?"</li>
+            </ul>
+        </div>
+        <div class="intro-media">
+            <img src="images/screenshot.png" alt="Vorschau des IT-Chatbots" />
+        </div>
+    </section>
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h3>Registrierung</h3>
+            <input type="text" id="username" placeholder="Neuer Benutzername...">
+            <button onclick="setInitUser()">Start</button>
+        </div>
+    </div>
+    <div id="messenger">
+        <header class="messenger-header">
+            <h3>IT-Chatbot</h3>
+        </header>
+        <div class="messages" id="msgs"></div>
+        <form class="input-area" id="chatForm">
+            <input type="text" id="msg" placeholder="Schreibe eine Nachricht...">
+            <button type="submit" id="sendBtn">Senden</button>
+        </form>
+    </div>
+</body>
+
+</html>
