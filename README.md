@@ -2,7 +2,7 @@
 
 Ein intelligenter Web-Chatbot, der entwickelt wurde, um Nutzer bei IT-bezogenen Fragen zu unterstützen. Er bietet eine moderne Benutzeroberfläche und einen dynamischen Gesprächsfluss, um präzise und kontextbezogene Lösungen bereitzustellen.
 
-![Screenshot der Anwendung](images/screenshot.png)
+![Screenshot der Anwendung](public/images/screenshot.png)
 
 ## 📋 Projektübersicht
 
